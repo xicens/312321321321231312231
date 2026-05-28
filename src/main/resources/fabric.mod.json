@@ -1,0 +1,45 @@
+{
+	"schemaVersion": 1,
+	"id": "xicens",
+	"version": "1.0.0",
+	"name": "Xicens Client",
+	"description": "Client-side utility mod for a cleaner Minecraft experience.",
+	"authors": [
+		"Xicens"
+	],
+	"contact": {
+		"homepage": "https://xicens.client"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/xicens/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"core.ClientMain"
+		]
+	},
+	"mixins": [
+		"rockstar.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"jars": [
+		{
+			"file": "libs/discord-rpc.jar"
+		},
+		{
+			"file": "META-INF/jars/controlify-2.2.1+1.21.4-fabric.jar"
+		},
+		{
+			"file": "META-INF/jars/yet_another_config_lib_v3-3.8.2+1.21.4-fabric.jar"
+		}
+	],
+	"suggests": {
+		"another-mod": "*"
+	},
+	"accessWidener": "rockstar.accesswidener"
+}

@@ -1,0 +1,18 @@
+# Игнорировать временные файлы и сборки Gradle
+.gradle/
+build/
+.gradle/loom-cache/
+bin/
+out/
+.idea/
+
+# Игнорировать системные файлы
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# Игнорировать настройки IDE
+.vscode/
+*.iml

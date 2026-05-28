@@ -1,0 +1,60 @@
+package moscow.rockstar.framework.msdf;
+
+import com.google.gson.Gson;
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
+import java.util.stream.Collectors;
+import moscow.rockstar.Rockstar;
+import net.minecraft.client.MinecraftClient;
+import net.minecraft.resource.ResourceManager;
+import net.minecraft.util.Identifier;
+
+public final class ResourceProvider {
+   private static final ResourceManager RESOURCE_MANAGER = MinecraftClient.getInstance().getResourceManager();
+   private static final Gson GSON = new Gson();
+
+   public static Identifier getShaderIdentifier(String name) {
+      return Rockstar.id("core/" + name);
+   }
+
+   public static <T> T fromJsonToInstance(Identifier identifier, Class<T> clazz) {
+      return (T)GSON.fromJson(toString(identifier), clazz);
+   }
+
+   public static String toString(Identifier identifier) {
+      return toString(identifier, "\n");
+   }
+
+   public static String toString(Identifier identifier, String delimiter) {
+      try {
+         String var4;
+         try (
+            InputStream inputStream = RESOURCE_MANAGER.open(identifier);
+            BufferedReader reader = new BufferedReader(new InputStreamReader(inputStream, StandardCharsets.UTF_8));
+         ) {
+            var4 = reader.lines().collect(Collectors.joining(delimiter));
+         }
+
+         return var4;
+      } catch (IOException var10) {
+         String path = "/assets/" + identifier.getNamespace() + "/" + identifier.getPath();
+         try (
+            InputStream inputStream = ResourceProvider.class.getResourceAsStream(path);
+         ) {
+            if (inputStream == null) {
+               throw new RuntimeException(var10);
+            }
+
+            try (BufferedReader reader = new BufferedReader(new InputStreamReader(inputStream, StandardCharsets.UTF_8))) {
+               return reader.lines().collect(Collectors.joining(delimiter));
+            }
+         } catch (IOException fallbackException) {
+            var10.addSuppressed(fallbackException);
+            throw new RuntimeException(var10);
+         }
+      }
+   }
+}

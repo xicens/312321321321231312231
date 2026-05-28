@@ -1,0 +1,8 @@
+{
+  "clickgui_open": { "sounds": [ "xicens:clickgui_open" ] },
+  "toggle": { "sounds": [ "xicens:toggle" ] },
+  "applepay": { "sounds": [ "xicens:applepay" ] },
+  "welcome": { "sounds": [ "xicens:welcome" ] },
+  "typing": { "sounds": [ "xicens:typing" ] },
+  "critical": { "sounds": [ "xicens:critical" ] }
+}

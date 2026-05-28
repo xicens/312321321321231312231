@@ -1,0 +1,1088 @@
+{
+  "modules": [
+    {
+      "name": "Low Armor Notify",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.low_armor_notify.durability_threshold": 50.0,
+        "modules.settings.low_armor_notify.notify_interval": 25.0,
+        "modules.settings.low_armor_notify.helmet": true,
+        "modules.settings.low_armor_notify.chestplate": true,
+        "modules.settings.low_armor_notify.leggings": true,
+        "modules.settings.low_armor_notify.boots": true
+      }
+    },
+    {
+      "name": "Donate Potions Notify",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.donate_potions_notify.notify_before": 5.0,
+        "modules.settings.donate_potions_notify.assassin": true,
+        "modules.settings.donate_potions_notify.paladin": true,
+        "modules.settings.donate_potions_notify.wrath": true,
+        "modules.settings.donate_potions_notify.sleeping": true,
+        "modules.settings.donate_potions_notify.radiation": true,
+        "modules.settings.donate_potions_notify.firecracker": true,
+        "modules.settings.donate_potions_notify.holy_water": true
+      }
+    },
+    {
+      "name": "Totem Tracker",
+      "enabled": true,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Hit Sound",
+      "enabled": false,
+      "key": 258,
+      "settings": {
+        "modules.settings.hit_sound.only_critical": true,
+        "modules.settings.hit_sound.sound": "Bonk",
+        "modules.settings.hit_sound.volume": 0.7,
+        "modules.settings.hit_sound.pitch": 1.3000001
+      }
+    },
+    {
+      "name": "Auto Sprint",
+      "enabled": false,
+      "key": 75,
+      "settings": {}
+    },
+    {
+      "name": "AutoRelist",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.autorelist.interval": 60.0
+      }
+    },
+    {
+      "name": "Menu",
+      "enabled": false,
+      "key": 344,
+      "settings": {}
+    },
+    {
+      "name": "Removals",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.removals.effects": {
+          "selected": [
+            "modules.settings.removals.hurtCam",
+            "modules.settings.removals.portal",
+            "modules.settings.removals.fire",
+            "modules.settings.removals.fov"
+          ],
+          "order": [
+            "modules.settings.removals.hurtCam",
+            "modules.settings.removals.scoreboard",
+            "modules.settings.removals.bossBar",
+            "modules.settings.removals.portal",
+            "modules.settings.removals.fire",
+            "modules.settings.removals.breakParticles",
+            "modules.settings.removals.water",
+            "modules.settings.removals.pumpkin",
+            "modules.settings.removals.fov",
+            "modules.settings.removals.weather",
+            "modules.settings.removals.vignette"
+          ]
+        },
+        "modules.settings.removals.sounds": {
+          "selected": [],
+          "order": [
+            "modules.settings.removals.beacon",
+            "modules.settings.removals.phantoms",
+            "modules.settings.removals.weatherSound"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Chat Helper",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.chat_helper.chat_history": true,
+        "modules.settings.chat_helper.anti_spam": true
+      }
+    },
+    {
+      "name": "Ambience",
+      "enabled": false,
+      "key": 329,
+      "settings": {
+        "modules.settings.ambience.end_sky": false,
+        "modules.settings.ambience.custom_time": true,
+        "modules.settings.ambience.time": 19000.0,
+        "modules.settings.ambience.bright": true
+      }
+    },
+    {
+      "name": "Swing Animation",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "swing.open_menu": "сука как сделать так чтобы для него не было кфг"
+      }
+    },
+    {
+      "name": "ItemRadius",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.itemradius.ender_eye": true,
+        "modules.settings.itemradius.ender_eye_color": {
+          "r": 255.0,
+          "g": 255.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "modules.settings.itemradius.sugar": true,
+        "modules.settings.itemradius.sugar_color": {
+          "r": 255.0,
+          "g": 255.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "modules.settings.itemradius.netherite_scrap": true,
+        "modules.settings.itemradius.netherite_scrap_color": {
+          "r": 255.0,
+          "g": 255.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "modules.settings.itemradius.dried_kelp": true,
+        "modules.settings.itemradius.dried_kelp_color": {
+          "r": 255.0,
+          "g": 255.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "modules.settings.itemradius.snowball": true,
+        "modules.settings.itemradius.snowball_color": {
+          "r": 255.0,
+          "g": 255.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "modules.settings.itemradius.proximity_color": true,
+        "modules.settings.itemradius.proximity_color_setting": {
+          "r": 0.0,
+          "g": 255.0,
+          "b": 0.0,
+          "a": 255.0
+        }
+      }
+    },
+    {
+      "name": "TNT Timer",
+      "enabled": true,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "View Model",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.view_model.main_translate_x": 0.0,
+        "modules.settings.view_model.main_translate_y": 0.0,
+        "modules.settings.view_model.main_translate_z": 0.0,
+        "modules.settings.view_model.main_rotate_x": 0.0,
+        "modules.settings.view_model.main_rotate_y": 0.0,
+        "modules.settings.view_model.main_rotate_z": 0.0,
+        "modules.settings.view_model.off_translate_x": 0.65000004,
+        "modules.settings.view_model.off_translate_y": -0.4,
+        "modules.settings.view_model.off_translate_z": -0.7,
+        "modules.settings.view_model.off_rotate_x": 0.0,
+        "modules.settings.view_model.off_rotate_y": 0.0,
+        "modules.settings.view_model.off_rotate_z": 0.0
+      }
+    },
+    {
+      "name": "Interface",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.interface.mode": "modules.settings.interface.liquidGlass",
+        "modules.settings.interface.themeMode": "modules.settings.interface.dark",
+        "modules.settings.interface.language": "Русский",
+        "modules.settings.interface.clientColor": {
+          "r": 0.0,
+          "g": 122.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "modules.settings.interface.minimalism.backgroundColor": {
+          "r": 20.0,
+          "g": 20.0,
+          "b": 20.0,
+          "a": 255.0
+        },
+        "modules.settings.interface.liquidGlass.glassColor": {
+          "r": 255.0,
+          "g": 255.0,
+          "b": 255.0,
+          "a": 0.0
+        },
+        "modules.settings.interface.liquidGlass.distortion": -0.19999999
+      }
+    },
+    {
+      "name": "Hit Effect",
+      "enabled": false,
+      "key": 76,
+      "settings": {
+        "modules.settings.hiteffect.sync_with_theme": true,
+        "modules.settings.hiteffect.color": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+        },
+        "modules.settings.hiteffect.totem_color": {
+          "r": 255.0,
+          "g": 215.0,
+          "b": 0.0,
+          "a": 255.0
+        },
+        "Режим отображения": "Стандарт",
+        "Дальность": 15.0,
+        "Скорость": 1200.0
+      }
+    },
+    {
+      "name": "Target ESP",
+      "enabled": false,
+      "key": 89,
+      "settings": {
+        "modules.settings.target_esp.mode": "modules.settings.target_esp.mode.ring",
+        "Синхронизация с темой": true,
+        "color": {
+          "r": 255.0,
+          "g": 255.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "modules.settings.target_esp.change_color_on_damage": true,
+        "modules.settings.target_esp.speed": 0.5,
+        "modules.settings.target_esp.size": 1.5,
+        "modules.settings.target_esp.particle_count": 20.0,
+        "modules.settings.target_esp.particle_thickness": 1.0
+      }
+    },
+    {
+      "name": "Custom Fog",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.custom_fog.distance": {
+          "first": 10.0,
+          "second": 50.0
+        },
+        "modules.settings.custom_fog.sync_with_theme": true,
+        "modules.settings.custom_fog.color": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+        }
+      }
+    },
+    {
+      "name": "Target List",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.target_list.players": []
+      }
+    },
+    {
+      "name": "FastExp",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.fast_exp.delay": 50.0
+      }
+    },
+    {
+      "name": "Aspect Ratio",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.aspect_ratio.ratio": 2.884
+      }
+    },
+    {
+      "name": "Zoom",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.zoom.key": 67,
+        "modules.settings.zoom.level": 4.0,
+        "modules.settings.zoom.smooth": true,
+        "modules.settings.zoom.smooth_speed": 300.0
+      }
+    },
+    {
+      "name": "Custom HitBox",
+      "enabled": false,
+      "key": 85,
+      "settings": {
+        "modules.settings.custom_hitbox.fill": false,
+        "Синхронизация с темой": true,
+        "Свечение": true,
+        "Интенсивность свечения": 0.5,
+        "Себя": false,
+        "Углы": true,
+        "Длина углов": 0.25,
+        "Только при наводке": false,
+        "modules.settings.custom_hitbox.color": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+        },
+        "Типы сущностей": {
+          "selected": [
+            "Игроки",
+            "Мобы",
+            "Предметы"
+          ],
+          "order": [
+            "Игроки",
+            "Мобы",
+            "Предметы"
+          ]
+        },
+        "Режим отображения": {
+          "selected": [
+            "Полный хитбокс"
+          ],
+          "order": [
+            "Полный хитбокс",
+            "Только верх"
+          ]
+        }
+      }
+    },
+    {
+      "name": "World",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.world.color_mode": "modules.settings.world.color_mode.custom",
+        "color": {
+          "r": 255.0,
+          "g": 255.0,
+          "b": 255.0,
+          "a": 255.0
+        }
+      }
+    },
+    {
+      "name": "Kill Effects",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.kill_effects.color_mode": "modules.settings.kill_effects.color_mode.client",
+        "modules.settings.kill_effects.color": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "modules.settings.kill_effects.play_sound": true,
+        "modules.settings.kill_effects.volume": 100.0,
+        "modules.settings.kill_effects.mobs": false,
+        "modules.settings.kill_effects.sound_type": "Kill1"
+      }
+    },
+    {
+      "name": "Prediction",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.prediction.entities": {
+          "selected": [
+            "modules.settings.prediction.entities.pearls",
+            "modules.settings.prediction.entities.tridents",
+            "modules.settings.prediction.entities.snowballs",
+            "modules.settings.prediction.entities.arrows",
+            "modules.settings.prediction.entities.potions"
+          ],
+          "order": [
+            "modules.settings.prediction.entities.pearls",
+            "modules.settings.prediction.entities.tridents",
+            "modules.settings.prediction.entities.snowballs",
+            "modules.settings.prediction.entities.arrows",
+            "modules.settings.prediction.entities.potions",
+            "modules.settings.prediction.entities.items"
+          ]
+        },
+        "modules.settings.prediction.render_mode": "modules.settings.prediction.render_mode.glow",
+        "modules.settings.prediction.hand": true
+      }
+    },
+    {
+      "name": "ShiftTap",
+      "enabled": false,
+      "key": 78,
+      "settings": {
+        "modules.settings.shifttap.interval": 1.0
+      }
+    },
+    {
+      "name": "Auto Invisible",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Пить заранее": false
+      }
+    },
+    {
+      "name": "Mine Helper",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Сохранять кирку": true,
+        "Прочность": 10.0
+      }
+    },
+    {
+      "name": "Middle Click",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Действие": {
+          "selected": [
+            "Бросать жемчуг"
+          ],
+          "order": [
+            "Бросать жемчуг",
+            "Добавлять друзей"
+          ]
+        },
+        "Клавиша друзей": 269,
+        "Клавиша перла": 2
+      }
+    },
+    {
+      "name": "Inventory Utils",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.invutils.targets": {
+          "selected": [
+            "modules.settings.invutils.item_scroller"
+          ],
+          "order": [
+            "modules.settings.invutils.item_scroller",
+            "modules.settings.invutils.slot_lock"
+          ]
+        },
+        "modules.settings.slot_lock.lock": {
+          "selected": [
+            "modules.settings.slot_lock.lock.slot1"
+          ],
+          "order": [
+            "modules.settings.slot_lock.lock.slot1",
+            "modules.settings.slot_lock.lock.slot2",
+            "modules.settings.slot_lock.lock.slot3",
+            "modules.settings.slot_lock.lock.slot4",
+            "modules.settings.slot_lock.lock.slot5",
+            "modules.settings.slot_lock.lock.slot6",
+            "modules.settings.slot_lock.lock.slot7",
+            "modules.settings.slot_lock.lock.slot8",
+            "modules.settings.slot_lock.lock.slot9"
+          ]
+        },
+        "modules.settings.invutils.delay": 50.0
+      }
+    },
+    {
+      "name": "Auto Eat",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.auto_eat.food": 15.0
+      }
+    },
+    {
+      "name": "Player Utils",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Anti AFK": false,
+        "Auto Respawn": false,
+        "Режимы": "Прыгать",
+        "Задержка": 50.0
+      }
+    },
+    {
+      "name": "Item Pickup",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Item Highlighter",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.item_highlighter.items": {
+          "selected": [
+            "Тотем",
+            "Зачарованное яблоко",
+            "Золотое яблоко",
+            "Золотая морковь",
+            "Исцел",
+            "Дезориентация",
+            "Трапка",
+            "Огненный смерч",
+            "Стан",
+            "Пласт",
+            "Божья аура",
+            "Явная пыль",
+            "Ком снега",
+            "Трапка (HW)",
+            "Взрывная трапка",
+            "Прощальный гул",
+            "Рюкзак",
+            "Арбалет",
+            "Сфера"
+          ],
+          "order": [
+            "Тотем",
+            "Зачарованное яблоко",
+            "Золотое яблоко",
+            "Золотая морковь",
+            "Исцел",
+            "Дезориентация",
+            "Трапка",
+            "Огненный смерч",
+            "Стан",
+            "Пласт",
+            "Божья аура",
+            "Явная пыль",
+            "Ком снега",
+            "Трапка (HW)",
+            "Взрывная трапка",
+            "Прощальный гул",
+            "Рюкзак",
+            "Арбалет",
+            "Сфера"
+          ]
+        },
+        "Тотем": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Зачарованное яблоко": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Золотое яблоко": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Золотая морковь": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Исцел": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Дезориентация": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Трапка": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Огненный смерч": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Стан": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Пласт": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Божья аура": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Явная пыль": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Ком снега": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Трапка (HW)": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Взрывная трапка": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Прощальный гул": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Рюкзак": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Арбалет": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Сфера": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        }
+      }
+    },
+    {
+      "name": "Region Helper",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.region_helper.server": "modules.settings.region_helper.server.funtime",
+        "modules.settings.region_helper.display_mode": {
+          "selected": [
+            "modules.settings.region_helper.display_mode.in_hand"
+          ],
+          "order": [
+            "modules.settings.region_helper.display_mode.in_hand",
+            "modules.settings.region_helper.display_mode.placed"
+          ]
+        },
+        "modules.settings.region_helper.funtime_region_types": {
+          "selected": [
+            "modules.settings.region_helper.region_types.iron",
+            "modules.settings.region_helper.region_types.gold",
+            "modules.settings.region_helper.region_types.diamond",
+            "modules.settings.region_helper.region_types.emerald",
+            "modules.settings.region_helper.region_types.diamond_ore",
+            "modules.settings.region_helper.region_types.emerald_ore"
+          ],
+          "order": [
+            "modules.settings.region_helper.region_types.iron",
+            "modules.settings.region_helper.region_types.gold",
+            "modules.settings.region_helper.region_types.diamond",
+            "modules.settings.region_helper.region_types.emerald",
+            "modules.settings.region_helper.region_types.diamond_ore",
+            "modules.settings.region_helper.region_types.emerald_ore"
+          ]
+        },
+        "modules.settings.region_helper.holyworld_region_types": {
+          "selected": [
+            "modules.settings.region_helper.holyworld.tiny_private",
+            "modules.settings.region_helper.holyworld.small_private",
+            "modules.settings.region_helper.holyworld.medium_private",
+            "modules.settings.region_helper.holyworld.big_private",
+            "modules.settings.region_helper.holyworld.unique_private"
+          ],
+          "order": [
+            "modules.settings.region_helper.holyworld.tiny_private",
+            "modules.settings.region_helper.holyworld.small_private",
+            "modules.settings.region_helper.holyworld.medium_private",
+            "modules.settings.region_helper.holyworld.big_private",
+            "modules.settings.region_helper.holyworld.unique_private"
+          ]
+        },
+        "modules.settings.region_helper.color.iron": {
+          "r": 200.0,
+          "g": 200.0,
+          "b": 200.0,
+          "a": 150.0
+        },
+        "modules.settings.region_helper.color.gold": {
+          "r": 255.0,
+          "g": 215.0,
+          "b": 0.0,
+          "a": 150.0
+        },
+        "modules.settings.region_helper.color.diamond": {
+          "r": 0.0,
+          "g": 255.0,
+          "b": 255.0,
+          "a": 150.0
+        },
+        "modules.settings.region_helper.color.emerald": {
+          "r": 0.0,
+          "g": 255.0,
+          "b": 0.0,
+          "a": 150.0
+        },
+        "modules.settings.region_helper.color.diamond_ore": {
+          "r": 100.0,
+          "g": 200.0,
+          "b": 255.0,
+          "a": 150.0
+        },
+        "modules.settings.region_helper.color.emerald_ore": {
+          "r": 50.0,
+          "g": 200.0,
+          "b": 50.0,
+          "a": 150.0
+        },
+        "modules.settings.region_helper.color.netherite_block": {
+          "r": 50.0,
+          "g": 50.0,
+          "b": 50.0,
+          "a": 150.0
+        }
+      }
+    },
+    {
+      "name": "Object Info",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.object_info.particle_mode": "modules.settings.object_info.particle_mode.gravity",
+        "modules.settings.object_info.debug_mode": false
+      }
+    },
+    {
+      "name": "Name Protect",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.name_protect.fake_name": "Nesquikddddasd                        "
+      }
+    },
+    {
+      "name": "Elytra Utils",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Клавиша свапа": 259,
+        "Клавиша фейерверка": 72,
+        "Fly после свапа на элитры": false
+      }
+    },
+    {
+      "name": "Freelook",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "freelook.keybind": 342
+      }
+    },
+    {
+      "name": "Tape Mouse",
+      "enabled": false,
+      "key": 78,
+      "settings": {
+        "modules.settings.tape_mouse.button": "modules.settings.tape_mouse.button.left",
+        "modules.settings.tape_mouse.delay": 1.0
+      }
+    },
+    {
+      "name": "Auto Accept",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Принимать": "Только друзей"
+      }
+    },
+    {
+      "name": "Death Cords",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "Ставить метку": false
+      }
+    },
+    {
+      "name": "MythUsers",
+      "enabled": true,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Auto Swap",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.auto_swap.button": 280,
+        "modules.settings.auto_swap.item": "modules.settings.auto_swap.item.talisman",
+        "modules.settings.auto_swap.swap_to": "modules.settings.auto_swap.swap_to.talisman"
+      }
+    },
+    {
+      "name": "Auto Join",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Режим": "Дуэли SpookyTime"
+      }
+    },
+    {
+      "name": "Assist",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Дезориентация": -1,
+        "Трапка": -1,
+        "Огненный смерч": -1,
+        "Пласт": -1,
+        "Божья аура": -1,
+        "Явная пыль": -1
+      }
+    },
+    {
+      "name": "Sounds",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "Громкость звука": 1.0,
+        "Звук переключения": "Классический"
+      }
+    },
+    {
+      "name": "Coord Invite",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "Бинд приглашения": -1,
+        "Ник игрока": ""
+      }
+    },
+    {
+      "name": "IRC",
+      "enabled": false,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "Spec Bind",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "Бинд спека": 88
+      }
+    },
+    {
+      "name": "Trails",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.trails.length": 250.0,
+        "modules.settings.trails.sync_with_theme": true,
+        "modules.settings.trails.color": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+        }
+      }
+    },
+    {
+      "name": "Jump Circle",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.jump_circle.size": 2.0,
+        "modules.settings.jump_circle.hold_time": 1.0,
+        "modules.settings.jump_circle.mode": "modules.settings.jump_circle.mode.classic",
+        "modules.settings.jump_circle.rotation_speed": 2.0,
+        "modules.settings.jump_circle.color_mode": "modules.settings.color_mode.custom",
+        "modules.settings.jump_circle.color_1": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "modules.settings.jump_circle.color_2": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "modules.settings.jump_circle.color_3": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "modules.settings.jump_circle.color_4": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        }
+      }
+    },
+    {
+      "name": "Crosshair",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.crosshair.length": 5.8,
+        "modules.settings.crosshair.thickness": 0.8,
+        "modules.settings.crosshair.gap": 1.0,
+        "modules.settings.crosshair.outline": false,
+        "modules.settings.crosshair.dynamic_gap": false,
+        "modules.settings.hit_particles.color_mode": "modules.settings.color_mode.custom",
+        "modules.settings.hit_particles.color": {
+          "r": 255.0,
+          "g": 255.0,
+          "b": 255.0,
+          "a": 255.0
+        }
+      }
+    },
+    {
+      "name": "Block Overlay",
+      "enabled": true,
+      "key": -1,
+      "settings": {
+        "modules.settings.blockoverlay.fill": true,
+        "modules.settings.blockoverlay.use_shader": false,
+        "modules.settings.blockoverlay.shader_mode": "modules.settings.blockoverlay.shader_mode.cobweb",
+        "modules.settings.blockoverlay.shader_opacity": 1.0,
+        "modules.settings.blockoverlay.shader_speed": 1.0,
+        "Синхронизация с темой": true,
+        "modules.settings.blockoverlay.color": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "Свечение": true,
+        "Интенсивность свечения": 0.5,
+        "Углы": true,
+        "Длина углов": 0.25
+      }
+    },
+    {
+      "name": "Hit Particles",
+      "enabled": false,
+      "key": 76,
+      "settings": {
+        "modules.settings.hit_particles.particle_type": "Glow",
+        "modules.settings.hit_particles.color_mode": "modules.settings.color_mode.client",
+        "modules.settings.hit_particles.color": {
+          "r": 138.0,
+          "g": 43.0,
+          "b": 226.0,
+          "a": 255.0
+        },
+        "modules.settings.hit_particles.speed": 1.5,
+        "modules.settings.hit_particles.size": 0.8,
+        "modules.settings.hit_particles.count": 30.0
+      }
+    },
+    {
+      "name": "Auto Near",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.auto_near.delay": 60.0
+      }
+    },
+    {
+      "name": "Item Physics",
+      "enabled": true,
+      "key": -1,
+      "settings": {}
+    },
+    {
+      "name": "FogBlur",
+      "enabled": false,
+      "key": -1,
+      "settings": {
+        "modules.settings.fogblur.fog_strength": 6.0,
+        "modules.settings.fogblur.fog_distance": 50.0,
+        "modules.settings.fogblur.linear_sampling": true,
+        "modules.settings.fogblur.fog_rgb_puke": false,
+        "modules.settings.fogblur.fog_rgb_puke_opacity": 30.0,
+        "modules.settings.fogblur.fog_rgb_puke_saturation": 70.0,
+        "modules.settings.fogblur.fog_rgb_puke_brightness": 100.0
+      }
+    },
+    {
+      "name": "Hands",
+      "enabled": false,
+      "key": 72,
+      "settings": {
+        "modules.settings.hands.mode": "Liquid Glass",
+        "Синхронизация с темой": true,
+        "Цвет шейдера": {
+          "r": 151.0,
+          "g": 71.0,
+          "b": 255.0,
+          "a": 255.0
+        },
+        "modules.settings.hands.solid_color": {
+          "r": 0.0,
+          "g": 255.0,
+          "b": 0.0,
+          "a": 255.0
+        },
+        "modules.settings.hands.solid_color2": {
+          "r": 255.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 255.0
+        },
+        "modules.settings.hands.gradient_speed": 0.5,
+        "modules.settings.hands.blur_strength": 11.0
+      }
+    }
+  ]
+}
